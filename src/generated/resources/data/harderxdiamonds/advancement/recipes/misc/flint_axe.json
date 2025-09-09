@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_reinforced_stick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "harderxdiamonds:reinforced_stick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "harderxdiamonds:flint_axe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_reinforced_stick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "harderxdiamonds:flint_axe"
+    ]
+  }
+}

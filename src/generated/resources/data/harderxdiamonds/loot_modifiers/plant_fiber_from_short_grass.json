@@ -1,0 +1,14 @@
+{
+  "type": "harderxdiamonds:add_item",
+  "conditions": [
+    {
+      "block": "minecraft:short_grass",
+      "condition": "minecraft:block_state_property"
+    },
+    {
+      "chance": 0.38,
+      "condition": "minecraft:random_chance"
+    }
+  ],
+  "item": "harderxdiamonds:plant_fiber"
+}

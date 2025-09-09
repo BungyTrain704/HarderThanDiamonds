@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "harderxdiamonds:flower_fiber"
+    },
+    "P": {
+      "item": "harderxdiamonds:plant_fiber"
+    }
+  },
+  "pattern": [
+    "PF",
+    "FP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "harderxdiamonds:fiber_thread"
+  }
+}

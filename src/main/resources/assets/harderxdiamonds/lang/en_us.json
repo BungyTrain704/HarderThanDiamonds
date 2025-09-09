@@ -1,0 +1,9 @@
+{
+  "item.harderxdiamonds.plant_fiber": "Plant Fiber",
+  "item.harderxdiamonds.flower_fiber": "Flower Fiber",
+  "item.harderxdiamonds.fiber_thread": "Fiber Thread",
+  "item.harderxdiamonds.reinforced_stick": "Reinforced Stick",
+  "item.harderxdiamonds.flint_axe": "Flint Axe",
+
+  "death.attack.punched_log": "%1$s died trying to punch a tree"
+}

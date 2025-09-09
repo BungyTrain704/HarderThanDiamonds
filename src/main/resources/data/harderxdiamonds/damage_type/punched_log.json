@@ -1,0 +1,6 @@
+{
+  "message_id": "punched_log",
+  "scaling": "never",
+  "exhaustion": 0.1,
+  "no_impact": true
+}
